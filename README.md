@@ -1,135 +1,57 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Qaseh</h1>
 
-<div align="center">
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<!-- 🌷 HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8C8DC,50:E6C6F7,100:D8C4F1&height=200&section=header&text=Hello,%20World!%20୨୧&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=welcome%20to%20my%20little%20corner%20of%20github&descAlignY=60&descSize=15"/>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-<!-- ✨ ANIMATED INTRO -->
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&pause=1200&color=C084FC&center=true&vCenter=true&width=600&lines=Hello!+Nice+to+meet+you+%E2%9C%BF;A+student+learning+to+code+%F0%9F%8C%B7;Growing+one+line+at+a+time+%E2%9C%A8;Turning+little+ideas+into+projects+%F0%9F%92%97" alt="Typing SVG"/>
-
-<br/>
-
-# 🌸 [Qaseh Khairina]
-
-### ✿ Student | Beginner Programmer | Future Developer ✿
-
-* A student learning to code, one step at a time. *
-
-[![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-E6B8D0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qasehkhairina)
-
-<br/>
-
-♡ ──────────────── ♡
-
-</div>
-
-## 🎀 About Me
-
-Hello there! Welcome to my little space on GitHub! 
-
-I'm a student who is currently exploring the world of programming and technology. I'm still at the beginning of my coding journey, learning new concepts, making mistakes, and improving along the way.
-
-- 🌷 Currently studying and exploring programming.
-- 💻 Learning C++ and programming fundamentals.
-- ✨ Interested in technology and creative projects.
-- 🧸 Believer in learning at my own pace.
-- 💗 Always curious to discover something new!
-
-> "Every expert was once a beginner."
-
----
-
-## 💻 Currently Learning
-
-<div align="center">
-
-| Language / Tool | My Journey |
-|:---:|:---|
-| C++ | 🌱 Learning |
-| VS Code | 🌷 Exploring |
-| Git & GitHub | 🌱 Getting started |
-
-<br/>
-
-<img src="https://img.shields.io/badge/Currently%20learning-C++-C8A2C8?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-
-</div>
-
-## 🧁 My Skills & Tools
-
-**Languages**
-
-<p>
-<img src="https://img.shields.io/badge/C++-C8A2C8?style=flat-square&logo=cplusplus&logoColor=white"/>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=qasehkhairina"><img src="https://www.gitskins.com/api/section/stats?username=qasehkhairina&theme=github-dark&mode=dark" alt="qasehkhairina's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=qasehkhairina&theme=nightowl&hide_border=true&cache_seconds=86400" alt="qasehkhairina's GitHub Streak" width="49%" />
 </p>
 
-**Tools & Platforms**
-
-<p>
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-AEC6CF?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-E6B8D0?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F4A7C5?style=flat-square&logo=git&logoColor=white"/>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=qasehkhairina&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=qasehkhairina&theme=github-dark&mode=dark" alt="Qaseh's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=qasehkhairina&theme=github-dark&mode=dark" alt="qasehkhairina's Activity Graph" />
 </p>
 
-*More skills will bloom as I continue learning! 🌼*
+## 🛠️ Languages & Tools
 
----
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-## 🌷 My Little Projects
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-A collection of my coding experiments, assignments and projects.
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-| Project | Description | Status |
-|:---|:---|:---|
-| 🌸 Project 01 | [Add project name and description] | 🌱 |
-| 🎀 Project 02 | [Add project name and description] | 🌱 |
-| 🧁 Project 03 | [Add project name and description] | ✨ |
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-*Every little project is another step forward!*
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
----
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-## 📊 My GitHub Statistics
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=qasehkhairina&show_icons=true&hide_border=true&title_color=C084FC&icon_color=F4A7C5&text_color=777777&bg_color=FFF7FB&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qasehkhairina&layout=compact&hide_border=true&title_color=C084FC&text_color=777777&bg_color=FFF7FB"/>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=qasehkhairina&theme=default&hide_border=true&background=FFF7FB&ring=C084FC&fire=F4A7C5&currStreakLabel=C084FC&sideLabels=777777&dates=AAAAAA"/>
-
-</div>
-
----
-
-## 💌 Let's Connect!
-
-I'd love to connect, learn and share ideas with other people in tech!
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=qasehkhairina&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=qasehkhairina&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=qasehkhairina&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-E6B8D0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qasehkhairina)
-
-<br/>
-
-♡ Feel free to say hello! ♡
-
+  <!---->
 </div>
 
----
-
-<div align="center">
-
-### 🌸 A Little Reminder 🌸
-
-*Small progress is still progress.*
-
-Thank you for visiting my profile!
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8C8DC,50:E6C6F7,100:D8C4F1&height=120&section=footer"/>
-
-</div>
-
+<p align="center"><sub>Qaseh · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=qasehkhairina">GitSkins</a></sub></p>
